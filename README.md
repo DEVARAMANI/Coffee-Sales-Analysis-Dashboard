@@ -24,7 +24,6 @@ This project is an **Interactive Power BI dashboard** designed to analyze coffee
 - **Dimensions**:
   - Coffee (`coffee_name`)
   - Cash Type (`payment method`)
-  - Date (`Year`, `Month`, `Day`)
 - **Relationships**: Star schema for optimized performance.
 
 ## 📊 Dashboard Highlights
